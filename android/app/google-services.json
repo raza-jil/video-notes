@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "340561984438",
+    "project_id": "video-to-notes-c327a",
+    "storage_bucket": "video-to-notes-c327a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:340561984438:android:3c08c87c68d4f513cd1f17",
+        "android_client_info": {
+          "package_name": "com.example.video_to_notes"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBG6MePANBIC696ZybF1rQ-aEdkZliXR-8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
