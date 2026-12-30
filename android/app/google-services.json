@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "955009484387",
+    "project_id": "video-to-text-converter-db923",
+    "storage_bucket": "video-to-text-converter-db923.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:955009484387:android:52b7e8d8878a4224295a56",
+        "android_client_info": {
+          "package_name": "com.example.video_to_text_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDZjVQWHHdWvet4GQFpWXL5ztezKS0l7X4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
